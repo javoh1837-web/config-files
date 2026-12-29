@@ -1,0 +1,58 @@
+{
+    // Fonts and theme
+    "editor.fontFamily": "GoogleSansCode Nerd Font",
+    "editor.fontSize": 24,
+    "editor.fontLigatures": false,
+    "terminal.integrated.fontFamily": "FiraMono Nerd Font Mono",
+    "terminal.integrated.fontSize": 20,
+    "workbench.colorTheme": "Dark Modern",
+    "workbench.iconTheme": "material-icon-theme",
+    // Window and workbench
+    "window.commandCenter": false,
+    "window.menuBarVisibility": "toggle",
+    "workbench.activityBar.location": "hidden",
+    "workbench.sideBar.location": "right",
+    "workbench.statusBar.visible": false,
+    "workbench.layoutControl.enabled": false,
+    "workbench.navigationControl.enabled": false,
+    "workbench.panel.showLabels": false,
+    "workbench.editor.showTabs": "single",
+    "workbench.editor.editorActionsLocation": "hidden",
+    "workbench.startupEditor": "none",
+    "workbench.tips.enabled": false,
+    "workbench.browser.showInTitleBar": false,
+    "chat.titleBar.openInAgentsWindow.enabled": false,
+    "breadcrumbs.enabled": false,
+    // Zen Mode: use the full width
+    "zenMode.centerLayout": false,
+    // Editor
+    "editor.minimap.enabled": false,
+    "editor.stickyScroll.enabled": false,
+    "editor.glyphMargin": false,
+    "editor.folding": false,
+    "editor.guides.indentation": false,
+    "editor.renderLineHighlight": "gutter",
+    "editor.overviewRulerBorder": false,
+    "editor.hideCursorInOverviewRuler": true,
+    "editor.scrollbar.vertical": "hidden",
+    "editor.scrollbar.horizontal": "hidden",
+    "editor.lightbulb.enabled": "off",
+    // Terminal
+    "terminal.integrated.stickyScroll.enabled": false,
+    // Git
+    "git.autofetch": true,
+    "git.suggestSmartCommit": false,
+    // Extensions
+    "github.copilot.enable": {
+        "*": false
+    },
+    "intellij.region": "apac",
+    "intellij.dataSharing": "none",
+    "cSpell.userWords": [
+        "Diyorbek",
+        "readln",
+        "stylesheet"
+    ],
+    "workbench.editor.empty.hint": "hidden",
+    "terminal.integrated.initialHint": false
+}
